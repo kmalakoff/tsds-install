@@ -5,7 +5,7 @@ import path from 'path';
 import type { Writable } from 'stream';
 import type { CommandCallback, CommandOptions } from 'tsds-lib';
 import url from 'url';
-import concatWritable from './lib/concatWritable.ts';
+import concatWritable from './lib/concat-writable.ts';
 
 const major = +process.versions.node.split('.')[0];
 // `node -e`, `node -p` and stdin scripts define require and __filename as globals, so a typeof check alone
